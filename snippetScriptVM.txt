@@ -1,0 +1,7 @@
+VBoxManage list | cut -d '"' -f 2 | while read machine; do
+   echo "$machine"
+done
+
+Esse comando corta o restante do nome na listagem do vboxmanage list.
+Tornando mais fácil de trabalhar com os dados resultantes
+

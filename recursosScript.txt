@@ -1,0 +1,5 @@
+Recursos
+
+https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/scripting#runjavascript
+https://github.com/papnkukn/vboxmanage-rest-api/blob/master/API.md
+https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/excel
